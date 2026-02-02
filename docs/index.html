@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Z Widget</title>
+    <link rel="manifest" href="manifest.json">
+  <style>
+  body {
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: #111;
+    font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  }
+
+  .z-box {
+    max-width: 60vw;      /* makes it smaller on narrow screens */
+    max-height: 40vh;     /* prevents it from taking over the screen */
+    cursor: pointer;
+    user-select: none;
+    transition: transform 0.1s ease;
+  }
+
+  .z-box:active {
+    transform: scale(0.95);
+  }
+</style>
+  </head>
+  <body>
+    <img src="snarky-z.png" class="z-box" onclick="alert('Hey teacher. You’re doing enough.')" />
+
+  </body>
+</html>
